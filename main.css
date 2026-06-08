@@ -1,0 +1,111 @@
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --bg-light: #004411;
+            --text-dark: #2c3e50;
+            --text-light: #ffffff;
+            
+            --padding-small: 8px;
+            --padding-medium: 15px;
+            --padding-large: 25px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            height: 2000px; 
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: var(--padding-large);
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: var(--padding-medium);
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .sticky-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--accent-color);
+            color: var(--text-light);
+            padding: var(--padding-medium);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            font-weight: bold;
+            z-index: 1000;
+        }
+
+
+        .box-wrapper {
+            background-color: white;
+            border: 2px dashed #bdc3c7;
+            padding: var(--padding-large);
+            margin-top: var(--padding-large);
+            position: relative; 
+            height: 400px;
+        }
+
+        .box {
+            color: var(--text-light);
+            padding: var(--padding-medium);
+            margin-bottom: var(--padding-small);
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .box-static {
+            position: static;
+            background-color: #95a5a6;
+        }
+
+        .box-relative {
+            position: relative;
+            top: 15px;
+            left: 30px;
+            background-color: #2ecc71;
+        }
+        .box-absolute {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background-color: #9b59b6;
+            margin-bottom: 0; 
+        }
+
+        .box-fixed {
+            position: fixed;
+            top: 50%;
+            left: 10px;
+            transform: translateY(-50%);
+            background-color: #f1c40f;
+            color: #333;
+        }
+
+        .box-sticky {
+            position: sticky;
+            top: 80px;
+            background-color: var(--secondary-color);
+            margin-top: 40px;
+        }
